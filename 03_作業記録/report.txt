@@ -1,0 +1,13 @@
+情報: 拡大率 (X) は制限されています。
+情報: 拡大率 (Y) は制限されています。
+'C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\Gerver\26-11-13第12弾充電機構-F_Cu.gbr' にプロットしました。
+'C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\Gerver\26-11-13第12弾充電機構-B_Cu.gbr' にプロットしました。
+'C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\Gerver\26-11-13第12弾充電機構-F_Paste.gbr' にプロットしました。
+'C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\Gerver\26-11-13第12弾充電機構-B_Paste.gbr' にプロットしました。
+'C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\Gerver\26-11-13第12弾充電機構-F_Silkscreen.gbr' にプロットしました。
+'C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\Gerver\26-11-13第12弾充電機構-B_Silkscreen.gbr' にプロットしました。
+'C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\Gerver\26-11-13第12弾充電機構-F_Mask.gbr' にプロットしました。
+'C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\Gerver\26-11-13第12弾充電機構-B_Mask.gbr' にプロットしました。
+'C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\Gerver\26-11-13第12弾充電機構-Edge_Cuts.gbr' にプロットしました。
+ガーバー ジョブ ファイル 'C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\Gerver\26-11-13第12弾充電機構-job.gbrjob' を作成しました。
+情報: 完了.

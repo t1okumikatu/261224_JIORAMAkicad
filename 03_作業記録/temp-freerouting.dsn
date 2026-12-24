@@ -1,0 +1,607 @@
+(pcb "C:\Users\t1oku\Documents\Desktop\26-11-6_第12弾充電機構\temp-freerouting.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.3")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  198000 -100000  100000 -100000  100000 -50000  198000 -50000
+            198000 -100000)
+    )
+    (via "Via[0-1]_600:300_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component 00ESP32S3:ina219
+      (place U3 169200 -75800 front 0 (PN INA219_Module))
+      (place U1 139361 -75887 front 0 (PN INA219_Module))
+    )
+    (component "Package_TO_SOT_SMD:SOT-23"
+      (place Q3 155800 -93000 front 0 (PN 2N7002))
+      (place Q1 155500 -83800 front 0 (PN 2N7002))
+      (place Q4 164900 -93300 front 0 (PN AO3401A))
+      (place Q2 164600 -83900 front 0 (PN AO3401A))
+    )
+    (component "00ESP32S3:JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical"
+      (place J1 178308 -58684 front 90 (PN Conn_01x02))
+      (place J3 177800 -72400 front 90 (PN Conn_01x02))
+    )
+    (component 00ESP32S3:R_0805_2012Metric
+      (place R2 142100 -82900 front 0 (PN 10k))
+      (place R4 142400 -91000 front 0 (PN 10k))
+      (place R3 136500 -91100 front 0 (PN 100k))
+      (place R1 136487.5 -82600 front 0 (PN 100k))
+    )
+    (component 00ESP32S3:BarrelJack_Horizontal
+      (place J2 176042.5 -85600 front 90 (PN "Jack-DC"))
+    )
+    (component 00ESP32S3:C_0805_2012Metric
+      (place C2 176000 -79400 front 0 (PN "100uF  10V"))
+      (place C1 148500 -83200 front 0 (PN "1uF  10V"))
+      (place C3 148650 -91000 front 0 (PN "1uF  10V"))
+    )
+    (component 00ESP32S3:ESP32S3CPU
+      (place U2 122166.5 -88709.6 front 180 (PN "MOUDLE-SEEEDUINO-XIAO-ESP32S3"))
+    )
+  )
+  (library
+    (image 00ESP32S3:ina219
+      (outline (polygon signal 0  995 -995  -25995 -995  -25995 22995  995 22995))
+      (outline (path signal 100  -20000 3017.4  -12700 3017.4))
+      (outline (path signal 100  -11176 2498.53  -11176 20358.5))
+      (outline (path signal 100  -23000 19024.6  -4267.2 19024.6))
+      (outline (path signal 100  -23000 3000  -4000 3000))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um (rotate 90) 1 -18780 3097.4)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um (rotate 90) 2 -16240 3097.4)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um (rotate 90) 3 -13700 3097.4)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um (rotate 90) 4 -11160 3097.4)
+      (pin RoundRect[A]Pad_2540.000000x1500.000000_225.856000_um_0.000000_0 (rotate 90) 5 -14685 18986.2)
+      (pin RoundRect[A]Pad_2540.000000x1500.000000_225.856000_um_0.000000_0 (rotate 90) 6 -11185 18986.2)
+    )
+    (image "Package_TO_SOT_SMD:SOT-23"
+      (outline (polygon signal 0  1695 -1745  -1695 -1745  -1695 1745  1695 1745))
+      (outline (path signal 120  760 1580  -1400 1580))
+      (outline (path signal 120  760 1580  760 650))
+      (outline (path signal 120  760 -1580  -700 -1580))
+      (outline (path signal 120  760 -1580  760 -650))
+      (outline (path signal 100  -700 950  -700 -1500))
+      (outline (path signal 100  -700 950  -150 1520))
+      (outline (path signal 100  -700 -1520  700 -1520))
+      (outline (path signal 100  -150 1520  700 1520))
+      (outline (path signal 100  700 1520  700 -1520))
+      (pin Rect[T]Pad_900.000000x800.000000_um 1 -1000 950)
+      (pin Rect[T]Pad_900.000000x800.000000_um 2 -1000 -950)
+      (pin Rect[T]Pad_900.000000x800.000000_um 3 1000 0)
+    )
+    (image "00ESP32S3:JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical"
+      (outline (polygon signal 0  -2995 -2695  -2995 2095  5495 2095  5495 -2695))
+      (outline (path signal 120  5110 1710  -2610 1710))
+      (outline (path signal 120  -2610 1710  -2610 -2310))
+      (outline (path signal 120  4610 1210  4610 0))
+      (outline (path signal 120  -2110 1210  4610 1210))
+      (outline (path signal 120  4610 0  5110 0))
+      (outline (path signal 120  -2110 0  -2110 1210))
+      (outline (path signal 120  -2610 0  -2110 0))
+      (outline (path signal 120  -2910 -110  -2910 -2610))
+      (outline (path signal 120  5110 -810  4110 -810))
+      (outline (path signal 120  4110 -810  4110 -2310))
+      (outline (path signal 120  -1610 -810  -1610 -2310))
+      (outline (path signal 120  -2610 -810  -1610 -810))
+      (outline (path signal 120  5110 -2310  5110 1710))
+      (outline (path signal 120  -2610 -2310  5110 -2310))
+      (outline (path signal 120  -2910 -2610  -410 -2610))
+      (outline (path signal 100  5000 1600  -2500 1600))
+      (outline (path signal 100  -2500 1600  -2500 -2200))
+      (outline (path signal 100  -2910 -110  -2910 -2610))
+      (outline (path signal 100  5000 -2200  5000 1600))
+      (outline (path signal 100  -2500 -2200  5000 -2200))
+      (outline (path signal 100  -2910 -2610  -410 -2610))
+      (pin RoundRect[A]Pad_1700.000000x2000.000000_250.951000_um_0.000000_0 1 0 0)
+      (pin Oval[A]Pad_1700.000000x2000.000000_um 2 2500 0)
+    )
+    (image 00ESP32S3:R_0805_2012Metric
+      (outline (polygon signal 0  1675 -945  -1675 -945  -1675 945  1675 945))
+      (outline (path signal 120  -227.064 735  227.064 735))
+      (outline (path signal 120  -227.064 -735  227.064 -735))
+      (outline (path signal 100  -1000 625  1000 625))
+      (outline (path signal 100  -1000 -625  -1000 625))
+      (outline (path signal 100  1000 625  1000 -625))
+      (outline (path signal 100  1000 -625  -1000 -625))
+      (pin RoundRect[T]Pad_1025.000000x1400.000000_250.951000_um_0.000000_0 1 -912.5 0)
+      (pin RoundRect[T]Pad_1025.000000x1400.000000_250.951000_um_0.000000_0 2 912.5 0)
+    )
+    (image 00ESP32S3:BarrelJack_Horizontal
+      (outline (polygon signal 0  995 -1995  995 -4745  -1005 -4745  -1005 -6745  -4995 -6745
+            -4995 -4745  -13995 -4745  -13995 4745  995 4745  995 1995  1995 1995
+            1995 -1995))
+      (outline (path signal 120  50 4800  1100 4800))
+      (outline (path signal 120  900 4600  900 2000))
+      (outline (path signal 120  -13800 4600  900 4600))
+      (outline (path signal 120  1100 3750  1100 4800))
+      (outline (path signal 120  900 -1900  900 -4600))
+      (outline (path signal 120  900 -4600  -1000 -4600))
+      (outline (path signal 120  -5000 -4600  -13800 -4600))
+      (outline (path signal 120  -13800 -4600  -13800 4600))
+      (outline (path signal 100  -3.213 4505.43  800 3750))
+      (outline (path signal 100  0 4500  -13700 4500))
+      (outline (path signal 100  -10200 4500  -10200 -4500))
+      (outline (path signal 100  -13700 4500  -13700 -4500))
+      (outline (path signal 100  800 -4500  800 3750))
+      (outline (path signal 100  -13700 -4500  800 -4500))
+      (pin Rect[A]Pad_3500.000000x3500.000000_um 1 0 0)
+      (pin RoundRect[A]Pad_3000.000000x3500.000000_752.854000_um_0.000000_0 2 -6000 0)
+      (pin RoundRect[A]Pad_3500.000000x3500.000000_878.330000_um_0.000000_0 3 -3000 -4700)
+    )
+    (image 00ESP32S3:C_0805_2012Metric
+      (outline (polygon signal 0  1695 -975  -1695 -975  -1695 975  1695 975))
+      (outline (path signal 120  -261.252 735  261.252 735))
+      (outline (path signal 120  -261.252 -735  261.252 -735))
+      (outline (path signal 100  -1000 625  1000 625))
+      (outline (path signal 100  -1000 -625  -1000 625))
+      (outline (path signal 100  1000 625  1000 -625))
+      (outline (path signal 100  1000 -625  -1000 -625))
+      (pin RoundRect[T]Pad_1000.000000x1450.000000_250.951000_um_0.000000_0 1 -950 0)
+      (pin RoundRect[T]Pad_1000.000000x1450.000000_250.951000_um_0.000000_0 2 950 0)
+    )
+    (image 00ESP32S3:ESP32S3CPU
+      (outline (path signal 100  -8750 10450  -8750 -10750))
+      (outline (path signal 100  -8750 10450  8750 10450))
+      (outline (path signal 100  8750 10450  8750 -10750))
+      (outline (path signal 100  8750 -10750  -8750 -10750))
+      (pin Round[A]Pad_1524.000000_um 1 -7620 7620)
+      (pin Round[A]Pad_1524.000000_um 2 -7620 5080)
+      (pin Round[A]Pad_1524.000000_um 3 -7620 2540)
+      (pin Round[A]Pad_1524.000000_um 4 -7620 0)
+      (pin Round[A]Pad_1524.000000_um 5 -7620 -2540)
+      (pin Round[A]Pad_1524.000000_um 6 -7620 -5080)
+      (pin Round[A]Pad_1524.000000_um 7 7620 -5080)
+      (pin Round[A]Pad_1524.000000_um 8 7620 -2540)
+      (pin Round[A]Pad_1524.000000_um 9 7620 0)
+      (pin Round[A]Pad_1524.000000_um 10 7620 2540)
+      (pin Round[A]Pad_1524.000000_um 11 7620 5080)
+      (pin Round[A]Pad_1524.000000_um 12 7620 7620)
+      (pin Round[A]Pad_1524.000000_um 43 -7620 -7620)
+      (pin Round[A]Pad_1524.000000_um 44 7607.6 -7584.8)
+    )
+    (padstack Round[A]Pad_1524.000000_um
+      (shape (circle F.Cu 1524))
+      (shape (circle B.Cu 1524))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x2000.000000_um
+      (shape (path F.Cu 1700  0 -150  0 150))
+      (shape (path B.Cu 1700  0 -150  0 150))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x1700.000000_um
+      (shape (path F.Cu 1700  0 0  0 0))
+      (shape (path B.Cu 1700  0 0  0 0))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_2540.000000x1500.000000_225.856000_um_0.000000_0
+      (shape (polygon F.Cu 0  -1270.86 525  -1253.66 611.431  -1204.7 684.704  -1131.43 733.664
+            -1045 750.856  1045 750.856  1131.43 733.664  1204.7 684.704
+            1253.66 611.431  1270.86 525  1270.86 -525  1253.66 -611.431
+            1204.7 -684.704  1131.43 -733.664  1045 -750.856  -1045 -750.856
+            -1131.43 -733.664  -1204.7 -684.704  -1253.66 -611.431  -1270.86 -525
+            -1270.86 525))
+      (shape (polygon B.Cu 0  -1270.86 525  -1253.66 611.431  -1204.7 684.704  -1131.43 733.664
+            -1045 750.856  1045 750.856  1131.43 733.664  1204.7 684.704
+            1253.66 611.431  1270.86 525  1270.86 -525  1253.66 -611.431
+            1204.7 -684.704  1131.43 -733.664  1045 -750.856  -1045 -750.856
+            -1131.43 -733.664  -1204.7 -684.704  -1253.66 -611.431  -1270.86 -525
+            -1270.86 525))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_3000.000000x3500.000000_752.854000_um_0.000000_0
+      (shape (polygon F.Cu 0  -1502.85 1000  -1487.3 1152.24  -1432.32 1318.17  -1340.55 1466.95
+            -1216.95 1590.55  -1068.17 1682.32  -902.24 1737.3  -750 1752.85
+            750 1752.85  902.24 1737.3  1068.17 1682.32  1216.95 1590.55
+            1340.55 1466.95  1432.32 1318.17  1487.3 1152.24  1502.85 1000
+            1502.85 -1000  1487.3 -1152.24  1432.32 -1318.17  1340.55 -1466.95
+            1216.95 -1590.55  1068.17 -1682.32  902.24 -1737.3  750 -1752.85
+            -750 -1752.85  -902.24 -1737.3  -1068.17 -1682.32  -1216.95 -1590.55
+            -1340.55 -1466.95  -1432.32 -1318.17  -1487.3 -1152.24  -1502.85 -1000
+            -1502.85 1000))
+      (shape (polygon B.Cu 0  -1502.85 1000  -1487.3 1152.24  -1432.32 1318.17  -1340.55 1466.95
+            -1216.95 1590.55  -1068.17 1682.32  -902.24 1737.3  -750 1752.85
+            750 1752.85  902.24 1737.3  1068.17 1682.32  1216.95 1590.55
+            1340.55 1466.95  1432.32 1318.17  1487.3 1152.24  1502.85 1000
+            1502.85 -1000  1487.3 -1152.24  1432.32 -1318.17  1340.55 -1466.95
+            1216.95 -1590.55  1068.17 -1682.32  902.24 -1737.3  750 -1752.85
+            -750 -1752.85  -902.24 -1737.3  -1068.17 -1682.32  -1216.95 -1590.55
+            -1340.55 -1466.95  -1432.32 -1318.17  -1487.3 -1152.24  -1502.85 -1000
+            -1502.85 1000))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_3500.000000x3500.000000_878.330000_um_0.000000_0
+      (shape (polygon F.Cu 0  -1753.33 875  -1745.29 993.575  -1699.45 1177.89  -1615.07 1348.04
+            -1496.07 1496.07  -1348.04 1615.07  -1177.89 1699.45  -993.575 1745.29
+            -875 1753.33  875 1753.33  993.575 1745.29  1177.89 1699.45
+            1348.04 1615.07  1496.07 1496.07  1615.07 1348.04  1699.45 1177.89
+            1745.29 993.575  1753.33 875  1753.33 -875  1745.29 -993.575
+            1699.45 -1177.89  1615.07 -1348.04  1496.07 -1496.07  1348.04 -1615.07
+            1177.89 -1699.45  993.575 -1745.29  875 -1753.33  -875 -1753.33
+            -993.575 -1745.29  -1177.89 -1699.45  -1348.04 -1615.07  -1496.07 -1496.07
+            -1615.07 -1348.04  -1699.45 -1177.89  -1745.29 -993.575  -1753.33 -875
+            -1753.33 875))
+      (shape (polygon B.Cu 0  -1753.33 875  -1745.29 993.575  -1699.45 1177.89  -1615.07 1348.04
+            -1496.07 1496.07  -1348.04 1615.07  -1177.89 1699.45  -993.575 1745.29
+            -875 1753.33  875 1753.33  993.575 1745.29  1177.89 1699.45
+            1348.04 1615.07  1496.07 1496.07  1615.07 1348.04  1699.45 1177.89
+            1745.29 993.575  1753.33 875  1753.33 -875  1745.29 -993.575
+            1699.45 -1177.89  1615.07 -1348.04  1496.07 -1496.07  1348.04 -1615.07
+            1177.89 -1699.45  993.575 -1745.29  875 -1753.33  -875 -1753.33
+            -993.575 -1745.29  -1177.89 -1699.45  -1348.04 -1615.07  -1496.07 -1496.07
+            -1615.07 -1348.04  -1699.45 -1177.89  -1745.29 -993.575  -1753.33 -875
+            -1753.33 875))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_1000.000000x1450.000000_250.951000_um_0.000000_0
+      (shape (polygon F.Cu 0  -500.951 475  -481.848 571.035  -427.449 652.449  -346.035 706.848
+            -249.999 725.95  250 725.951  346.035 706.848  427.449 652.449
+            481.848 571.035  500.95 474.999  500.951 -475  481.848 -571.035
+            427.449 -652.449  346.035 -706.848  249.999 -725.95  -250 -725.951
+            -346.035 -706.848  -427.449 -652.449  -481.848 -571.035  -500.95 -474.999
+            -500.951 475))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_1025.000000x1400.000000_250.951000_um_0.000000_0
+      (shape (polygon F.Cu 0  -513.451 450  -494.348 546.035  -439.949 627.449  -358.535 681.848
+            -262.499 700.95  262.5 700.951  358.535 681.848  439.949 627.449
+            494.348 546.035  513.45 449.999  513.451 -450  494.348 -546.035
+            439.949 -627.449  358.535 -681.848  262.499 -700.95  -262.5 -700.951
+            -358.535 -681.848  -439.949 -627.449  -494.348 -546.035  -513.45 -449.999
+            -513.451 450))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_1700.000000x2000.000000_250.951000_um_0.000000_0
+      (shape (polygon F.Cu 0  -850.951 750  -831.848 846.035  -777.449 927.449  -696.035 981.848
+            -599.999 1000.95  600 1000.95  696.035 981.848  777.449 927.449
+            831.848 846.035  850.95 749.999  850.951 -750  831.848 -846.035
+            777.449 -927.449  696.035 -981.848  599.999 -1000.95  -600 -1000.95
+            -696.035 -981.848  -777.449 -927.449  -831.848 -846.035  -850.95 -749.999
+            -850.951 750))
+      (shape (polygon B.Cu 0  -850.951 750  -831.848 846.035  -777.449 927.449  -696.035 981.848
+            -599.999 1000.95  600 1000.95  696.035 981.848  777.449 927.449
+            831.848 846.035  850.95 749.999  850.951 -750  831.848 -846.035
+            777.449 -927.449  696.035 -981.848  599.999 -1000.95  -600 -1000.95
+            -696.035 -981.848  -777.449 -927.449  -831.848 -846.035  -850.95 -749.999
+            -850.951 750))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_3500.000000x3500.000000_um
+      (shape (rect F.Cu -1750 -1750 1750 1750))
+      (shape (rect B.Cu -1750 -1750 1750 1750))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_900.000000x800.000000_um
+      (shape (rect F.Cu -450 -400 450 400))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1700.000000x1700.000000_um
+      (shape (rect F.Cu -850 -850 850 850))
+      (shape (rect B.Cu -850 -850 850 850))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:300_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net "Net-(U1-VCC)"
+      (pins U3-1 U2-10 U1-1)
+    )
+    (net GNDPWR
+      (pins U3-2 Q3-2 Q1-2 J1-2 J2-2 C2-2 J3-2 U2-11 U1-2)
+    )
+    (net "Net-(U1-SCL)"
+      (pins U3-3 U2-6 U1-3)
+    )
+    (net "Net-(U1-SDA)"
+      (pins U3-4 U2-5 U1-4)
+    )
+    (net "Net-(Q2-D)"
+      (pins Q2-3 U1-5)
+    )
+    (net "Net-(J1-Pin_1)"
+      (pins J1-1 U1-6)
+    )
+    (net "Net-(Q4-D)"
+      (pins U3-5 Q4-3)
+    )
+    (net "Net-(J3-Pin_1)"
+      (pins U3-6 J3-1)
+    )
+    (net "Net-(Q3-G)"
+      (pins Q3-1 U2-2)
+    )
+    (net "Net-(Q3-D)"
+      (pins Q3-3 R4-2)
+    )
+    (net "Net-(Q1-G)"
+      (pins Q1-1 U2-1)
+    )
+    (net "Net-(Q1-D)"
+      (pins Q1-3 R2-2)
+    )
+    (net "Net-(Q2-G)"
+      (pins R2-1 R1-1 C1-1 Q2-1)
+    )
+    (net "Net-(Q4-G)"
+      (pins R4-1 Q4-1 R3-1 C3-1)
+    )
+    (net "Net-(Q2-S)"
+      (pins Q4-2 R3-2 R1-2 J2-1 C2-1 C1-2 Q2-2 C3-2 U2-12)
+    )
+    (net "unconnected-(U2-PA10_A2_D2_ADC-Pad3)"
+      (pins U2-3)
+    )
+    (net "unconnected-(U2-PA11_A3_D3-Pad4)"
+      (pins U2-4)
+    )
+    (net "unconnected-(U2-PA7_A8_D8_SCK-Pad7)"
+      (pins U2-7)
+    )
+    (net "unconnected-(U2-PA5_A9_D9_MISO-Pad8)"
+      (pins U2-8)
+    )
+    (net "unconnected-(U2-PA6_A10_D10_MOSI-Pad9)"
+      (pins U2-9)
+    )
+    (net "unconnected-(U2-PB08_A6_TX-Pad43)"
+      (pins U2-43)
+    )
+    (net "unconnected-(U2-PB09_D7_RX-Pad44)"
+      (pins U2-44)
+    )
+    (class kicad_default GNDPWR "Net-(J1-Pin_1)" "Net-(J3-Pin_1)" "Net-(Q1-D)"
+      "Net-(Q1-G)" "Net-(Q2-D)" "Net-(Q2-G)" "Net-(Q2-S)" "Net-(Q3-D)" "Net-(Q3-G)"
+      "Net-(Q4-D)" "Net-(Q4-G)" "Net-(U1-SCL)" "Net-(U1-SDA)" "Net-(U1-VCC)"
+      "unconnected-(U2-PA10_A2_D2_ADC-Pad3)" "unconnected-(U2-PA11_A3_D3-Pad4)"
+      "unconnected-(U2-PA5_A9_D9_MISO-Pad8)" "unconnected-(U2-PA6_A10_D10_MOSI-Pad9)"
+      "unconnected-(U2-PA7_A8_D8_SCK-Pad7)" "unconnected-(U2-PB08_A6_TX-Pad43)"
+      "unconnected-(U2-PB09_D7_RX-Pad44)"
+      (circuit
+        (use_via "Via[0-1]_600:300_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+    (wire (path F.Cu 250  174138 -80311.5  175050 -79400)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  150498 -90102.4  149600 -91000)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  163623 -85600  163600 -85576.7)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  149785 -81742.7  150346 -82303.7)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  163900 -94976.7  164090 -95166.4)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  138257 -81742.7  149785 -81742.7)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  150346 -82303.7  149450 -83200)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  159074 -90102.4  150498 -90102.4)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  164090 -95166.4  164399 -95166.4)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  176042 -85600  163623 -85600)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  163600 -85576.7  159074 -90102.4)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  137412 -91100  138302 -90210.5)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  163600 -84850  163600 -85576.7)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  137400 -82600  138257 -81742.7)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  163900 -94250  163900 -94976.7)(net "Net-(Q2-S)")(type route))
+    (wire (path B.Cu 250  176042 -82215.5  176042 -85600)(net "Net-(Q2-S)")(type route))
+    (wire (path B.Cu 250  150498 -82455  150498 -90102.4)(net "Net-(Q2-S)")(type route))
+    (wire (path B.Cu 250  176042 -85600  173966 -85600)(net "Net-(Q2-S)")(type route))
+    (wire (path B.Cu 250  164399 -95166.4  173966 -85600)(net "Net-(Q2-S)")(type route))
+    (wire (path B.Cu 250  150346 -82303.7  150498 -82455)(net "Net-(Q2-S)")(type route))
+    (wire (path B.Cu 250  174138 -80311.5  176042 -82215.5)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  135859 -92653.3  137412 -91100)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  118223 -92653.3  135859 -92653.3)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  114546 -96329.6  118223 -92653.3)(net "Net-(Q2-S)")(type route))
+    (wire (path B.Cu 250  176042 -85600  176042 -85600)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  176042 -85600  176042 -85600)(net "Net-(Q2-S)")(type route))
+    (wire (path F.Cu 250  153435 -92483.3  149183 -92483.3)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  146666 -92034.2  142522 -92034.2)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  163123 -92350  162940 -92350)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  142522 -92034.2  141488 -91000)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  147700 -91000  146666 -92034.2)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  163900 -92350  163123 -92350)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  149183 -92483.3  147700 -91000)(net "Net-(Q4-G)")(type route))
+    (wire (path B.Cu 250  162914 -92323.9  162940 -92350)(net "Net-(Q4-G)")(type route))
+    (wire (path B.Cu 250  153594 -92323.9  162914 -92323.9)(net "Net-(Q4-G)")(type route))
+    (wire (path B.Cu 250  153435 -92483.3  153594 -92323.9)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  137167 -89520.4  135588 -91100)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  140008 -89520.4  137167 -89520.4)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  141488 -91000  140008 -89520.4)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  135588 -91100  135588 -91100)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  141488 -91000  141488 -91000)(net "Net-(Q4-G)")(type route))
+    (wire (path F.Cu 250  163418 -83858.5  163600 -83676.7)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  141188 -83630.5  141188 -82900)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  146788 -83962.5  141520 -83962.5)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  163600 -82950  163600 -83676.7)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  141520 -83962.5  141188 -83630.5)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  149035 -84685  153509 -84685)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  147550 -83200  149035 -84685)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  147550 -83200  146788 -83962.5)(net "Net-(Q2-G)")(type route))
+    (wire (path B.Cu 250  162592 -84685  163418 -83858.5)(net "Net-(Q2-G)")(type route))
+    (wire (path B.Cu 250  153509 -84685  162592 -84685)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  136938 -83962.5  141520 -83962.5)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  135575 -82600  136938 -83962.5)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  141188 -82900  141188 -82900)(net "Net-(Q2-G)")(type route))
+    (wire (path F.Cu 250  143536 -82377  144263 -82377)(net "Net-(Q1-D)")(type route))
+    (wire (path F.Cu 250  146025 -80615  150577 -80615)(net "Net-(Q1-D)")(type route))
+    (wire (path F.Cu 250  153762 -83800  155723 -83800)(net "Net-(Q1-D)")(type route))
+    (wire (path F.Cu 250  143012 -82900  143536 -82377)(net "Net-(Q1-D)")(type route))
+    (wire (path F.Cu 250  156500 -83800  155723 -83800)(net "Net-(Q1-D)")(type route))
+    (wire (path F.Cu 250  150577 -80615  153762 -83800)(net "Net-(Q1-D)")(type route))
+    (wire (path B.Cu 250  144263 -82377  146025 -80615)(net "Net-(Q1-D)")(type route))
+    (wire (path F.Cu 250  151864 -79487.3  154500 -82123.3)(net "Net-(Q1-G)")(type route))
+    (wire (path F.Cu 250  154500 -82850  154500 -82123.3)(net "Net-(Q1-G)")(type route))
+    (wire (path F.Cu 250  154500 -82850  154500 -82123.3)(net "Net-(Q1-G)")(type route))
+    (wire (path F.Cu 250  153017 -80640  151491 -80640)(net "Net-(Q1-G)")(type route))
+    (wire (path F.Cu 250  154500 -82123.3  153017 -80640)(net "Net-(Q1-G)")(type route))
+    (wire (path B.Cu 187.4  150452 -81678.5  151491 -80640)(net "Net-(Q1-G)")(type route))
+    (wire (path B.Cu 187.4  146650 -81678.5  150452 -81678.5)(net "Net-(Q1-G)")(type route))
+    (wire (path B.Cu 250  128682 -95225  129786 -96329.6)(net "Net-(Q1-G)")(type route))
+    (wire (path B.Cu 250  128682 -93285.5  128682 -95225)(net "Net-(Q1-G)")(type route))
+    (wire (path B.Cu 250  129448 -92519.6  128682 -93285.5)(net "Net-(Q1-G)")(type route))
+    (wire (path B.Cu 250  130423 -92519.6  129448 -92519.6)(net "Net-(Q1-G)")(type route))
+    (wire (path B.Cu 250  134105 -88837.7  130423 -92519.6)(net "Net-(Q1-G)")(type route))
+    (wire (path B.Cu 250  139491 -88837.7  134105 -88837.7)(net "Net-(Q1-G)")(type route))
+    (wire (path B.Cu 250  146650 -81678.5  139491 -88837.7)(net "Net-(Q1-G)")(type route))
+    (wire (path B.Cu 250  129786 -96329.6  129786 -96329.6)(net "Net-(Q1-G)")(type route))
+    (wire (path F.Cu 250  144210 -90102.4  143312 -91000)(net "Net-(Q3-D)")(type route))
+    (wire (path F.Cu 250  155807 -93000  156800 -93000)(net "Net-(Q3-D)")(type route))
+    (wire (path B.Cu 250  155807 -93000  154229 -94577.9)(net "Net-(Q3-D)")(type route))
+    (wire (path B.Cu 250  148686 -94577.9  144210 -90102.4)(net "Net-(Q3-D)")(type route))
+    (wire (path B.Cu 250  154229 -94577.9  148686 -94577.9)(net "Net-(Q3-D)")(type route))
+    (wire (path F.Cu 250  154800 -92776.7  154447 -93129.6)(net "Net-(Q3-G)")(type route))
+    (wire (path F.Cu 250  154800 -92050  154800 -92776.7)(net "Net-(Q3-G)")(type route))
+    (wire (path F.Cu 250  153013 -93789.6  153478 -93324.8)(net "Net-(Q3-G)")(type route))
+    (wire (path F.Cu 250  129786 -93789.6  153013 -93789.6)(net "Net-(Q3-G)")(type route))
+    (wire (path F.Cu 187.4  153701 -93101.4  153991 -93101.4)(net "Net-(Q3-G)")(type route))
+    (wire (path F.Cu 187.4  153478 -93324.8  153701 -93101.4)(net "Net-(Q3-G)")(type route))
+    (wire (path F.Cu 250  154419 -93101.4  154447 -93129.6)(net "Net-(Q3-G)")(type route))
+    (wire (path F.Cu 250  153991 -93101.4  154419 -93101.4)(net "Net-(Q3-G)")(type route))
+    (wire (path B.Cu 500  173601 -72400  158015 -56813.8)(net "Net-(J3-Pin_1)")(type route))
+    (wire (path B.Cu 500  177800 -72400  173601 -72400)(net "Net-(J3-Pin_1)")(type route))
+    (wire (path F.Cu 250  164934 -93300  165900 -93300)(net "Net-(Q4-D)")(type route))
+    (wire (path B.Cu 500  165332 -67630.7  154515 -56813.8)(net "Net-(Q4-D)")(type route))
+    (wire (path B.Cu 250  165332 -92902.6  165332 -92868.1)(net "Net-(Q4-D)")(type route))
+    (wire (path B.Cu 500  167500 -70000  167500 -90700)(net "Net-(Q4-D)")(type route))
+    (wire (path B.Cu 500  165332 -92868.1  167500 -90700)(net "Net-(Q4-D)")(type route))
+    (wire (path B.Cu 500  165332 -67631.9  167600 -69900)(net "Net-(Q4-D)")(type route))
+    (wire (path B.Cu 500  165332 -67630.7  165332 -67631.9)(net "Net-(Q4-D)")(type route))
+    (wire (path B.Cu 500  164934 -93300  165332 -92902.6)(net "Net-(Q4-D)")(type route))
+    (wire (path B.Cu 500  167600 -69900  167500 -70000)(net "Net-(Q4-D)")(type route))
+    (wire (path F.Cu 500  129959 -58684  128176 -56900.8)(net "Net-(J1-Pin_1)")(type route))
+    (wire (path F.Cu 500  178308 -58684  129959 -58684)(net "Net-(J1-Pin_1)")(type route))
+    (wire (path F.Cu 250  164645 -83900  165600 -83900)(net "Net-(Q2-D)")(type route))
+    (wire (path B.Cu 250  154193 -65300  154135 -65241.9)(net "Net-(Q2-D)")(type route))
+    (wire (path B.Cu 500  164645 -69545.4  160400 -65300)(net "Net-(Q2-D)")(type route))
+    (wire (path B.Cu 500  124676 -56900.8  133017 -65241.9)(net "Net-(Q2-D)")(type route))
+    (wire (path B.Cu 500  164645 -83900  164645 -69545.4)(net "Net-(Q2-D)")(type route))
+    (wire (path B.Cu 500  133017 -65241.9  154135 -65241.9)(net "Net-(Q2-D)")(type route))
+    (wire (path B.Cu 250  160342 -65241.9  160400 -65300)(net "Net-(Q2-D)")(type route))
+    (wire (path B.Cu 500  154135 -65241.9  160342 -65241.9)(net "Net-(Q2-D)")(type route))
+    (wire (path F.Cu 250  154502 -70360.9  154889 -70360.9)(net "Net-(U1-SDA)")(type route))
+    (wire (path F.Cu 250  128201 -72789.6  142430 -72789.6)(net "Net-(U1-SDA)")(type route))
+    (wire (path F.Cu 250  158040 -72702.6  156863 -72702.6)(net "Net-(U1-SDA)")(type route))
+    (wire (path F.Cu 187.4  143693 -71527.4  153335 -71527.4)(net "Net-(U1-SDA)")(type route))
+    (wire (path F.Cu 250  154889 -70360.9  156863 -72334.9)(net "Net-(U1-SDA)")(type route))
+    (wire (path F.Cu 187.4  153335 -71527.4  154502 -70360.9)(net "Net-(U1-SDA)")(type route))
+    (wire (path F.Cu 250  142430 -72789.6  143693 -71527.4)(net "Net-(U1-SDA)")(type route))
+    (wire (path F.Cu 250  156863 -72334.9  156863 -72702.6)(net "Net-(U1-SDA)")(type route))
+    (wire (path B.Cu 250  130904 -76669.4  128201 -73966.3)(net "Net-(U1-SDA)")(type route))
+    (wire (path B.Cu 250  130904 -85052  130904 -76669.4)(net "Net-(U1-SDA)")(type route))
+    (wire (path B.Cu 250  129786 -86169.6  130904 -85052)(net "Net-(U1-SDA)")(type route))
+    (wire (path B.Cu 250  128201 -72789.6  128201 -73966.3)(net "Net-(U1-SDA)")(type route))
+    (wire (path F.Cu 250  153404 -73990  154323 -73070.3)(net "Net-(U1-SCL)")(type route))
+    (wire (path F.Cu 250  127670 -73990  153404 -73990)(net "Net-(U1-SCL)")(type route))
+    (wire (path F.Cu 250  154323 -73070.3  154323 -72702.6)(net "Net-(U1-SCL)")(type route))
+    (wire (path F.Cu 250  125661 -72789.6  126838 -72789.6)(net "Net-(U1-SCL)")(type route))
+    (wire (path F.Cu 250  126838 -73157.3  127670 -73990)(net "Net-(U1-SCL)")(type route))
+    (wire (path F.Cu 250  155500 -72702.6  154323 -72702.6)(net "Net-(U1-SCL)")(type route))
+    (wire (path F.Cu 250  126838 -72789.6  126838 -73157.3)(net "Net-(U1-SCL)")(type route))
+    (wire (path B.Cu 250  125661 -79504.1  129786 -83629.6)(net "Net-(U1-SCL)")(type route))
+    (wire (path B.Cu 250  125661 -72789.6  125661 -79504.1)(net "Net-(U1-SCL)")(type route))
+    (wire (path B.Cu 250  129786 -83629.6  129786 -83629.6)(net "Net-(U1-SCL)")(type route))
+    (wire (path B.Cu 250  114610 -93789.6  114700 -93700)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  114547 -93789.6  114610 -93789.6)(net GNDPWR)(type route))
+    (wire (path F.Cu 250  154291 -85685.3  146601 -85685.3)(net GNDPWR)(type route))
+    (wire (path F.Cu 250  159890 -91600  157540 -93950)(net GNDPWR)(type route))
+    (wire (path F.Cu 250  154800 -93950  153808 -93950)(net GNDPWR)(type route))
+    (wire (path F.Cu 250  177855 -78495.3  176950 -79400)(net GNDPWR)(type route))
+    (wire (path F.Cu 250  154500 -84750  154500 -85476.7)(net GNDPWR)(type route))
+    (wire (path F.Cu 250  157540 -93950  154800 -93950)(net GNDPWR)(type route))
+    (wire (path F.Cu 250  176042 -91600  159890 -91600)(net GNDPWR)(type route))
+    (wire (path F.Cu 250  154500 -85476.7  154291 -85685.3)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  178127 -89515.9  178127 -78767.2)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  153920 -86057  152804 -87172.4)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  178127 -78767.2  177855 -78495.3)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  152804 -87172.4  152804 -92946.3)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  177800 -69900  177800 -68723.3)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  178308 -56184  178308 -57360.7)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  179684 -66839.3  177800 -68723.3)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  177800 -69900  177800 -71076.7)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  176042 -91600  178127 -89515.9)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  178308 -57360.7  179190 -57360.7)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  152818 -74021.8  152960 -73879.3)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  152960 -72702.6  152960 -73879.3)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  153920 -86057  152818 -84954.9)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  152804 -92946.3  153808 -93950)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  154291 -85685.3  153920 -86057)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  179132 -77218.2  179132 -71526)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  177855 -78495.3  179132 -77218.2)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  178682 -71076.7  177800 -71076.7)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  179132 -71526  178682 -71076.7)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  152818 -84954.9  152818 -74021.8)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  179684 -57854.2  179684 -66839.3)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  179190 -57360.7  179684 -57854.2)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  114547 -93789.6  114546 -93789.6)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  123121 -82993.7  122256 -83858.5)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  123121 -72789.6  123121 -82993.7)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  122256 -86143.8  114700 -93700)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  122256 -83858.5  122256 -86143.8)(net GNDPWR)(type route))
+    (wire (path F.Cu 250  176042 -91600  176042 -91600)(net GNDPWR)(type route))
+    (wire (path B.Cu 250  150420 -79013.3  150420 -72702.6)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  114480 -91183.1  114480 -90790)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  114546 -91249.6  114480 -91183.1)(net "Net-(U1-VCC)")(type route))
+    (wire (path F.Cu 250  120581 -72789.6  121758 -72789.6)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  148108 -71567.3  149243 -72702.6)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  142737 -71567.3  148108 -71567.3)(net "Net-(U1-VCC)")(type route))
+    (wire (path F.Cu 250  122612 -71567.3  142737 -71567.3)(net "Net-(U1-VCC)")(type route))
+    (wire (path F.Cu 250  121758 -72421.8  122612 -71567.3)(net "Net-(U1-VCC)")(type route))
+    (wire (path F.Cu 250  121758 -72789.6  121758 -72421.8)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  150420 -72702.6  149243 -72702.6)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  114844 -84899.6  113459 -84899.6)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  120581 -79162.9  114844 -84899.6)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  120581 -72789.6  120581 -79162.9)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 187.4  113459 -86357.2  112217 -87599.3)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 187.4  113459 -84899.6  113459 -86357.2)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  112217 -88527.2  114480 -90790)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  112217 -87599.3  112217 -88527.2)(net "Net-(U1-VCC)")(type route))
+    (wire (path B.Cu 250  114546 -91249.6  114546 -91249.6)(net "Net-(U1-VCC)")(type route))
+    (via "Via[0-1]_600:300_um"  138302 -90210.5 (net "Net-(Q2-S)")(type route))
+    (via "Via[0-1]_600:300_um"  150346 -82303.7 (net "Net-(Q2-S)")(type route))
+    (via "Via[0-1]_600:300_um"  150498 -90102.4 (net "Net-(Q2-S)")(type route))
+    (via "Via[0-1]_600:300_um"  174138 -80311.5 (net "Net-(Q2-S)")(type route))
+    (via "Via[0-1]_600:300_um"  164399 -95166.4 (net "Net-(Q2-S)")(type route))
+    (via "Via[0-1]_600:300_um"  153435 -92483.3 (net "Net-(Q4-G)")(type route))
+    (via "Via[0-1]_600:300_um"  162940 -92350 (net "Net-(Q4-G)")(type route))
+    (via "Via[0-1]_600:300_um"  153509 -84685 (net "Net-(Q2-G)")(type route))
+    (via "Via[0-1]_600:300_um"  163418 -83858.5 (net "Net-(Q2-G)")(type route))
+    (via "Via[0-1]_600:300_um"  146025 -80615 (net "Net-(Q1-D)")(type route))
+    (via "Via[0-1]_600:300_um"  144263 -82377 (net "Net-(Q1-D)")(type route))
+    (via "Via[0-1]_600:300_um"  151491 -80640 (net "Net-(Q1-G)")(type route))
+    (via "Via[0-1]_600:300_um"  144210 -90102.4 (net "Net-(Q3-D)")(type route))
+    (via "Via[0-1]_600:300_um"  155807 -93000 (net "Net-(Q3-D)")(type route))
+    (via "Via[0-1]_600:300_um"  164934 -93300 (net "Net-(Q4-D)")(type route))
+    (via "Via[0-1]_600:300_um"  164645 -83900 (net "Net-(Q2-D)")(type route))
+    (via "Via[0-1]_600:300_um"  177855 -78495.3 (net GNDPWR)(type route))
+    (via "Via[0-1]_600:300_um"  154291 -85685.3 (net GNDPWR)(type route))
+    (via "Via[0-1]_600:300_um"  153808 -93950 (net GNDPWR)(type route))
+    (via "Via[0-1]_600:300_um"  122256 -83858.5 (net GNDPWR)(type route))
+    (via "Via[0-1]_600:300_um"  142737 -71567.3 (net "Net-(U1-VCC)")(type route))
+  )
+)
